@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nature | Explorer</title>
+    <style>
+        body{
+            margin: 0;
+        }
+        .main-img{
+            width: 100%;
+            height: 500px;
+            background-attachment: fixed;
+            opacity: 75%;
+        }
+        .text{
+            position: absolute;
+            left: 30%;
+            top: 20%;
+            font-size: 30px;
+            color:darkolivegreen;
+            text-align: center;
+        }
+        .title{
+            font-size: 60px;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+        hr{
+            background-color: darkolivegreen;
+            height: 3px;
+        }
+        .img-grid{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: flex-start;
+        }
+        .img-grid-items{
+            margin: 5px;
+            width: 327px;
+            height: 200px;
+            opacity: 50%;
+        }
+        .img-grid-items:hover{
+            opacity: 100%;
+        }
+    </style>
+</head>
+<body>
+    <img src="\practice\image-1.webp" class="main-img">
+    <div class="text">
+        <div class="title">Explor Nature</div>
+        <div>Discover beautiful places around the world</div>
+    </div>
+    <hr>
+    <div class="img-grid">
+        <img class="img-grid-items" src="2.jfif">
+        <img class="img-grid-items" src="3.jfif">
+        <img class="img-grid-items" src="4.jfif">
+        <img class="img-grid-items" src="5.jfif">
+        <img class="img-grid-items" src="5.jfif">
+        <img class="img-grid-items" src="4.jfif">
+        <img class="img-grid-items" src="3.jfif">
+        <img class="img-grid-items" src="2.jfif">
+    </div>
+</body>
+</html>
