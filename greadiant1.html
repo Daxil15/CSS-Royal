@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Greadiant | Linear Greadiant</title>
+    <style>
+        .box-grid{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: flex-start;
+            gap: 10px;
+        }
+        .box{
+            width: 150px;
+            height: 150px;
+        }
+        .gra1{
+            background: radial-gradient(indigo , rgb(238, 255, 0) ,red 25%, rgb(98, 87, 255));
+        }
+        .gra2{
+            background: radial-gradient(circle, rgb(98, 87, 255),red, rgb( 238, 255, 0));
+        }
+        .gra3{
+            background: conic-gradient(rgb(238, 255, 0), blue,red, blueviolet);
+        }
+        .gra4{
+            background: linear-gradient(to right, rgb(238, 255, 0), rgb(98, 87, 255));
+        }
+        .gra5{
+            width: 200px;
+            height: 100px;
+            background: linear-gradient(indigo, blue, blueviolet, rgb(199, 6, 199), rgb(233, 71, 98), red, orange, rgb(238, 255, 0) );
+            border-radius: 100px 100px 0 0;             
+        }
+    </style>
+</head>
+<body>
+    <div class="box-grid">
+        <div class="box gra1">
+            Greadiant
+        </div>
+        <div class="box gra2">
+            Greadiant
+        </div>
+        <div class="box gra3">
+            Greadiant
+        </div>
+        <div class="box gra4">
+            Greadiant
+        </div>
+        <div class="box gra5">
+        </div>
+    </div>
+</body>
+</html>
