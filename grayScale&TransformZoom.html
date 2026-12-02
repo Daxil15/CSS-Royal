@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!-- <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -79,6 +79,231 @@
         <img class="img-grid-items img-grid-items-zoomIn" src="practice/10.jfif">
         <img class="img-grid-items img-grid-items-grayscale" src="practice/3.jfif">
         <img class="img-grid-items img-grid-items-zoomIn" src="practice/9.jfif">
+    </div>
+</body>
+</html>-->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nature | Explorer</title>
+    <style>
+        body{
+            margin: 0;
+        }
+        .main-img{
+            width: 100%;
+            height: 500px;
+            background-attachment: fixed;
+            opacity: 75%;
+        }
+        .text{
+            position: absolute;
+            left: 30%;
+            top: 20%;
+            font-size: 30px;
+            color: white;
+            text-shadow: 10px 10px 10px black;
+            text-align: center;
+        }
+        .title{
+            font-size: 60px;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+        .sub-title{
+            font-size: 40px;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+        hr{
+            background-color: darkolivegreen;
+            height: 3px;
+        }
+        .img-grid{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: flex-start;
+        }
+        .img-grid-items{
+            margin: 5px;
+            width: 327px;
+            height: 200px;
+            opacity: 50%;
+        }
+        .img-grid-items:hover{
+            opacity: 100%;
+        }
+        .img-grid-items-grayscale{
+            filter:grayscale(70%);
+        }
+        .img-grid-items-grayscale:hover{
+            filter:grayscale(0%);
+        }
+        .img-grid-items-zoomIn:hover{
+            transform: scale(1.1);
+            transition: 1s;
+        }
+
+        /* ---------- Filter cards ---------- */
+        .filter-section{
+            background-color: #f0f2f5;
+            padding: 30px 20px;
+        }
+        .filter-heading{
+            text-align: center;
+            font-family: Arial, sans-serif;
+            margin: 0 0 25px;
+        }
+        .cards{
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .card{
+            background: white;
+            border-radius: 12px;
+            padding: 15px;
+            text-align: center;
+            font-family: Arial, sans-serif;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        .card:hover{
+            background: #e5ff00;
+            transition: 1s;
+        }
+        .card h3{
+            margin: 0 0 12px;
+            font-size: 18px;
+        }
+        .card img{
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+        .card p{
+            font-size: 15px;
+            color: #444;
+            margin: 12px 0;
+        }
+        .card h5{
+            display: block;
+            background: black;
+            color: #e5ff00;
+            font-family: Consolas, monospace;
+            font-size: 16px;
+            padding: 10px;
+            border-radius: 6px;
+        }
+
+        .f-grayscale{ 
+            filter: grayscale(100%); 
+        }
+        .f-blur{ 
+            filter: blur(4px); 
+        }
+        .f-brightness{ 
+            filter: brightness(150%); 
+        }
+        .f-contrast{ 
+            filter: contrast(200%); 
+        }
+        .f-sepia{ 
+            filter: sepia(100%); 
+        }
+        .f-saturate{ 
+            filter: saturate(250%); 
+        }
+        .f-invert{ 
+            filter: invert(100%); 
+        }
+    </style>
+</head>
+<body>
+    <img src="\practice\image-1.webp" class="main-img">
+    <div class="text">
+        <div class="title">Explor Nature</div>
+        <div class="sub-title">Welcome To Edinburgh !</div>
+        <div>Discover beautiful places around the world</div>
+    </div>
+    <hr>
+    <div class="img-grid">
+        <img class="img-grid-items" src="practice/2.jfif">
+        <img class="img-grid-items" src="practice/3.jfif">
+        <img class="img-grid-items" src="practice/4.jfif">
+        <img class="img-grid-items" src="practice/5.jfif">
+        <img class="img-grid-items img-grid-items-grayscale" src="practice/8.jfif">
+        <img class="img-grid-items img-grid-items-zoomIn" src="practice/10.jfif">
+        <img class="img-grid-items img-grid-items-grayscale" src="practice/3.jfif">
+        <img class="img-grid-items img-grid-items-zoomIn" src="practice/9.jfif">
+    </div>
+
+    <!-- Filter cards -->
+    <div class="filter-section">
+        <h2 class="filter-heading">CSS Image Filters</h2>
+        <div class="cards">
+
+            <div class="card">
+                <h3>Original</h3>
+                <img src="practice/9.jfif">
+                <p>Normal Image</p>
+                <h5>filter: none;</h5>
+            </div>
+
+            <div class="card">
+                <h3>Grayscale</h3>
+                <img class="f-grayscale" src="practice/9.jfif">
+                <p>Converts image to black &amp; white.</p>
+                <h5>grayscale(100%)</h5>
+            </div>
+
+            <div class="card">
+                <h3>Blur</h3>
+                <img class="f-blur" src="practice/9.jfif">
+                <p>Makes image blurry.</p>
+                <h5>blur(4px)</h5>
+            </div>
+
+            <div class="card">
+                <h3>Brightness</h3>
+                <img class="f-brightness" src="practice/9.jfif">
+                <p>Increases brightness.</p>
+                <h5>brightness(150%)</h5>
+            </div>
+
+            <div class="card">
+                <h3>Contrast</h3>
+                <img class="f-contrast" src="practice/9.jfif">
+                <p>Increases contrast.</p>
+                <h5>contrast(200%)</h5>
+            </div>
+
+            <div class="card">
+                <h3>Sepia</h3>
+                <img class="f-sepia" src="practice/9.jfif">
+                <p>Old photograph effect.</p>
+                <h5>sepia(100%)</h5>
+            </div>
+
+            <div class="card">
+                <h3>Saturate</h3>
+                <img class="f-saturate" src="practice/9.jfif">
+                <p>Increases color intensity.</p>
+                <h5>saturate(250%)</h5>
+            </div>
+
+            <div class="card">
+                <h3>Invert</h3>
+                <img class="f-invert" src="practice/9.jfif">
+                <p>Reverses image colors.</p>
+                <h5>invert(100%)</h5>
+            </div>
+
+        </div>
     </div>
 </body>
 </html>
