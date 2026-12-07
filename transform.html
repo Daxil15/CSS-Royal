@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transform | effect </title>
+    <style>
+        .box{
+            display:flex;
+            gap: 30px;
+        }
+        .img{
+            width: 250px;
+            height: 250px;
+            margin: 20px auto;
+        }
+        .img:hover{
+            transform: scale(1.5);
+            transition: 1s;
+        }
+        .img1{
+            width: 250px;
+            height: 250px;
+            margin: 20px auto;
+        }
+        .img1:hover{
+            transform: rotate(180deg);
+            transition: 1s;
+        }
+        .img2{
+            width: 250px;
+            height: 250px;
+            margin: 20px auto;
+        }
+        .img2:hover{
+            transform: skew(45deg);
+            transition: 1s;
+        }
+        .img3{
+            width: 250px;
+            height: 250px;
+            margin: 20px auto;
+        }
+        .img3:hover{
+            transform: translate(40px, 270px) rotate(270deg) skewY(-30deg);
+            transition: 1s;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <img src="master/g.png"  class="img">
+        <img src="master/city.jfif"  class="img1">
+        <img src="master/somnath.jpg"  class="img2">
+        <img src="master/The-Rann-Utsav-at-Rann-of-Kutch.jpg"  class="img3">
+    </div>
+</body>
+</html>

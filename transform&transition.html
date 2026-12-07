@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transform | Effects</title>
+    <style>
+        body{
+            background-color: gray;
+        }
+        .card{
+            width:300px;
+            height: 500px;
+            background-color: white;
+            border: 4px solid white;
+            border-radius: 50px;
+            margin: 80px auto;
+        }
+        .image{
+            width: 280px;
+            height: 250px;
+            margin-top: 10px;
+            margin-left: 10px;
+            border-radius: 50px;
+        }
+        .image:hover{
+            transform: skewY(10deg);
+            transition: 1s;
+        }
+        h3{
+            text-align: center;
+            font-Size: 30px;
+            font-weight:  bolder;
+        }
+        p{
+            margin-top: -10px;
+            font-size: 20px;
+            text-align: center;
+        }
+        .btn{
+            font-size: 20px;
+            font-weight:bolder;
+            background-color: blue;
+            color: white;
+            width: 100px;
+            height: 35px;
+            margin-left: 35%;
+            padding-top: 10px;
+            border-radius: 10px;
+        }
+        a{
+            text-decoration: none;
+        }
+        a:visited{
+            color: white
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <img src="camera.jpg" class="image">
+        <h3>Camera</h3>
+        <p>Leatest camera with modern features.</p>
+        <p>$ 599</p>
+        <p class="btn"><a href="">Buy Now</p>
+    </div>
+</body>
+</html>
