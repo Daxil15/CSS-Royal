@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loading | animation</title>
+    <style>
+        .loading{
+            width:100px;
+            height: 100px;
+            border: 10px solid black;
+            border-top:10px solid blue;
+            border-radius: 50%;
+            animation: loading 1.5s linear infinite;
+        }
+        @keyframes loading{
+            from{
+                transform: rotate(0deg);
+            }
+            to{
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="loading"></div>
+</body>
+</html>
