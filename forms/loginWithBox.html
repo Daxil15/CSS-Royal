@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+        body{
+            background-color: darkgrey;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .text {
+            height: 25px;
+            width: 250px;
+            border: 3px solid gray;
+            border-radius: 10px;
+            margin-bottom: 10px;
+            display: block;
+            font-size: 15px;
+        }
+        .text:focus {
+            border: 4px solid rgb(19, 35, 216);
+            outline: none;
+        }
+        .btn {
+            background-color: lightblue;
+            padding: 5px 7px;
+            border: none;
+            height: 35px;
+            width: 256px;
+            margin-top: auto;
+            border-radius: 10px;
+            font-size: 20px;
+        }
+        .btn:hover{
+            background-color: blue;
+            transition-duration: 1s;
+            color:white;
+            cursor: pointer;
+        }
+        label{
+            display: block;
+            margin-bottom: 5px;
+            font-size: 25px;
+        }
+        .box{   
+            width:300px;
+            height: 2   00px;
+            background-color: white;
+            border: 3px solid white;
+            border-radius: 5%;
+            display: flex;
+            justify-content: center;
+            padding: 40px 20px;    
+        }
+    </style>
+  </head>
+  <body>
+    <div class="box">
+        <form action="./login.html">
+            <label for="">User Name :</label>
+            <input type="text" placeholder="Enter User Name" class="text" />
+            
+            <label for="">Password :</label>
+            <input type="password" placeholder="Enter Password" class="text" />
+            
+            <input type="submit" value="Login" class="btn" />
+        </form>
+    </div>
+  </body>
+</html>

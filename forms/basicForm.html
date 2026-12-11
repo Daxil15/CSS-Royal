@@ -10,6 +10,8 @@
         width: 250px;
         border: 3px solid gray;
         border-radius: 10px;
+        margin-bottom: 10px;
+        display: block;
       }
       .text:focus {
         border: 4px solid rgb(19, 35, 216);
@@ -21,6 +23,7 @@
         border: none;
         height: 35px;
         width: 80px;
+        margin-top: 5px;
       }
       .clearbtn {
         background-color: rgb(241, 122, 126);
@@ -28,15 +31,18 @@
         border: none;
         height: 35px;
         width: 80px;
+        margin-top: 5px;
       }
       .btn:hover{
         transform: scale(1.08);
         background-color: blue;
+        color:white;
         cursor: pointer;
       }
       .clearbtn:hover{
         transform: scale(1.08);
         background-color: red;
+        color:white;
         cursor: pointer;
       }
       label{
@@ -46,19 +52,19 @@
     </style>
   </head>
   <body>
-    <form action="./login.html">
+    <form action="loginWithBox.html">
       <label for="">First Name :</label>
-      <input type="text" placeholder="Enter First Name" class="text" />
-      <br /><br />
+      <inpu t type="text" placeholder="Enter First Name" class="text" />
+
       <label for="">Last Name :</label>
       <input type="text" placeholder="Enter Last Name" class="text" />
-      <br /><br />
+      
       <label for="">Email :</label>
       <input type="email" placeholder="Enter Email ID" class="text" />
-      <br /><br />
+      
       <label for="">Password :</label>
       <input type="password" placeholder="Enter Password" class="text" />
-      <br /><br />
+      
       <input type="submit" value="Sign Up" class="btn" />
       <input type="reset" value="Clear" class="clearbtn" />
     </form>
